@@ -24,8 +24,10 @@ Browse all binaries and checksums on the **[Latest GitHub Release](https://githu
 2. **If Edge or Chrome blocks the download** (*"isn't commonly downloaded"*): click **`...` (More actions)** next to the download → **Keep** → **Show more** → **Keep anyway**.
 3. Double-click `Shiftline_0.5.1_x64-setup.exe`.
 4. When **Windows Defender SmartScreen** displays **"Windows protected your PC"**:
+
    - Click **`More info`** (under the warning text).
    - Confirm the App name is `Shiftline_0.5.1_x64-setup.exe`, then click **`Run anyway`**.
+
 5. Complete the short setup wizard — installs per-user under `%LOCALAPPDATA%\Programs\Shiftline\` with zero admin prompt.
 6. Launch **Shiftline** from the Start menu. *(If SmartScreen prompts once on first launch, click **`More info`** → **`Run anyway`**.)*
 
@@ -40,16 +42,21 @@ Browse all binaries and checksums on the **[Latest GitHub Release](https://githu
 2. Double-click the `.dmg` to mount it, drag **`Shiftline.app`** into **`Applications`**, and eject the disk image.
 3. Open **Shiftline** once from **Applications**. When macOS Gatekeeper warns that Apple cannot verify the developer, click **`Done`** / **`OK`** (do **not** click *Move to Trash*).
 4. Allow Shiftline using **either** System Settings **or** Terminal:
+
    - **GUI Method (macOS 15 Sequoia+ and macOS 13–14):**
      1. Open **System Settings** → **Privacy & Security**.
      2. Scroll down to **Security** — look for *"Shiftline was blocked to protect your Mac"*.
      3. Click **`Open Anyway`**, authenticate with Touch ID or your password, and click **`Open`**.
+
      *(On macOS 12–14, right-clicking `Shiftline.app` in Finder → **Open** → **Open** also works.)*
+
    - **Terminal Method (fastest — works on all macOS versions, including if macOS reports the app *"is damaged"*):**
+
      ```bash
      xattr -cr /Applications/Shiftline.app
      open /Applications/Shiftline.app
      ```
+
 5. Subsequent launches open normally without prompts.
 
 ### Step-by-Step Installation — Linux (Ubuntu / Debian `.deb`)
